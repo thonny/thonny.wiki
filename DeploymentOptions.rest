@@ -30,7 +30,7 @@ Independently of the Thonny program files' location, on the first run it creates
 This directory can be opened when you select "Tools => Open Thonny data directory" in Thonny.
 
 
-(P)re-configuring
+Pre-configuring
 -----------------------------------------
 There are various ways for customizing Thonny for all users.
 
