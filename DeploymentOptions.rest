@@ -32,7 +32,7 @@ This directory can be opened when you select "Tools => Open Thonny data director
 
 (P)re-configuring
 -----------------------------------------
-There are various ways for customizing Thonny for all users in a classroom.
+There are various ways for customizing Thonny for all users.
 
 defaults.ini
 ~~~~~~~~~~~~
