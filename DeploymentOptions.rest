@@ -16,11 +16,29 @@ If the computer lab supports persistent user profiles and the users' disk quota 
 
 Most likely the admins will want to install it for all users (see above). The installation procedure can be scripted (see http://www.jrsoftware.org/ishelp/index.php?topic=setupcmdline for instructions about command line usage of the Windows installer). You can install Thonny either locally or to a network drive.
 
-Pre-configuring an all-users installation
------------------------------------------
-You can **pre-configure Thonny** for all future users by arranging a suitable ``configuration.ini`` in their `Thonny user directory` (see below). You can do it by letting Thonny know how to initialize that directory. For this you should create a directory named ``user_dir_template`` under the ``thonny``-package (eg. ``P:\ClassroomNetworkPrograms\Thonny\Lib\site-packages\thonny\user_dir_template``). This directory will be copied as the Thonny user directory for all users who haven't run Thonny yet.
+Location of Thonny's user data (configuration and log files)
+------------------------------------------------------------
+Independently of the Thonny program files' location, on the first run it creates a directory which is used for storing user configuration and logs. The path of this directory is chosen as follows:
 
-For example, if you want to use a separate Python installation for the backend, the `configuration.ini` should be something like this:
+* if **environment variable** ``THONNY_USER_DIR`` is defined ⇒ the value of this variable
+* else if Thonny runs in **portable mode** ⇒ ``user_data`` under the main directory of the program (Since 3.2)
+* else if pip-installed into a **virtual environment** ⇒ ``.thonny`` under the root of the environment
+* else if installed on **Windows** ⇒ ``%APPDATA%\Thonny``
+* else if installed on **macOS** ⇒ ``~/Library/Thonny``
+* else if installed on **Linux** ⇒ ``$XDG_CONFIG_HOME/Thonny`` (usually ``~/.config/Thonny``)
+
+This directory can be opened when you select "Tools => Open Thonny data directory" in Thonny.
+
+
+(P)re-configuring
+-----------------------------------------
+There are various ways for **(p)re-configuring Thonny** for all users.
+
+defaults.ini
+~~~~~~~~~~~~
+File _defaults.ini_ under `thonny` package can be used to override default/initial configuration values. Since Thonny 3.3 an empty file with instructions is provided, for earlier versions you need to create it yourself.
+
+For example, if you want to use a separate Python installation for the backend, the `defaults.ini` should be something like this:
 
 .. sourcecode:: ini
 
@@ -28,7 +46,24 @@ For example, if you want to use a separate Python installation for the backend, 
     backend_name = CustomCPython
     
     [CustomInterpreter]
-    path = C:\Python37-64\python.exe
+    path = C:\Python39-64\python.exe
+
+
+
+user_dir_template
+~~~~~~~~~~~~~~~~~
+You can let Thonny know how to initialize the _user data directory_. For this you should create a directory named ``user_dir_template`` under the ``thonny``-package (eg. ``P:\ClassroomNetworkPrograms\Thonny\Lib\site-packages\thonny\user_dir_template``). This directory will be copied as the Thonny user directory for all users who haven't run Thonny yet.
+
+customize.py
+~~~~~~~~~~~~ 
+At launch time Thonny looks for a script named ``customize.py`` under thonny package (eg. ``C:\Users\Aivar\AppData\Local\Programs\Thonny\Lib\site-packages\thonny``). If present, this is run before the main launch procedure.
+
+You can use this to prepare the environment for Thonny, eg:
+
+.. sourcecode:: python
+
+    import os
+    os.environ["AN_IMPORTANT_ENV_VAR"] = "1234"
 
 
 Preparing shared 3rd party packages and plug-ins
@@ -63,26 +98,4 @@ pip-installing Thonny to an existing Python
 --------------------------------------------
 See `here <SeparateInstall>`_.
 
-Location of Thonny's user data (configuration and log files)
-------------------------------------------------------------
-Independently of the Thonny program files' location, on the first run it creates a directory which is used for storing user configuration and logs. The path of this directory is chosen as follows:
 
-* if **environment variable** ``THONNY_USER_DIR`` is defined ⇒ the value of this variable
-* else if Thonny runs in **portable mode** ⇒ ``user_data`` under the main directory of the program (Since 3.2)
-* else if pip-installed into a **virtual environment** ⇒ ``.thonny`` under the root of the environment
-* else if installed on **Windows** ⇒ ``%APPDATA%\Thonny``
-* else if installed on **macOS** ⇒ ``~/Library/Thonny``
-* else if installed on **Linux** ⇒ ``$XDG_CONFIG_HOME/Thonny`` (usually ``~/.config/Thonny``)
-
-This directory can be opened when you select "Tools => Open Thonny data directory" in Thonny.
-
-customize.py
-------------
-At launch time Thonny looks for a script named ``customize.py`` under thonny package (eg. ``C:\Users\Aivar\AppData\Local\Programs\Thonny\Lib\site-packages\thonny``). If present, this is run before the main launch procedure.
-
-You can use this to prepare the environment for Thonny, eg:
-
-.. sourcecode:: python
-
-    import os
-    os.environ["AN_IMPORTANT_ENV_VAR"] = "1234"
