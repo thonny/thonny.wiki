@@ -36,7 +36,7 @@ There are various ways for customizing Thonny for all users.
 
 defaults.ini
 ~~~~~~~~~~~~
-File _defaults.ini_ under `thonny` package can be used to override default/initial configuration values. Since Thonny 3.3 an empty file with instructions is provided, for earlier versions you need to create it yourself.
+File __defaults.ini__ under `thonny` package can be used to override default/initial configuration values. Since Thonny 3.3 an empty file with instructions is provided, for earlier versions you need to create it yourself.
 
 For example, if you want to use a separate Python installation for the backend, the `defaults.ini` should be something like this:
 
@@ -52,7 +52,7 @@ For example, if you want to use a separate Python installation for the backend, 
 
 user_dir_template
 ~~~~~~~~~~~~~~~~~
-You can let Thonny know how to initialize the _user data directory_. For this you should create a directory named ``user_dir_template`` under the ``thonny``-package (eg. ``P:\ClassroomNetworkPrograms\Thonny\Lib\site-packages\thonny\user_dir_template``). This directory will be copied as the Thonny user directory for all users who haven't run Thonny yet.
+You can let Thonny know how to initialize the __user data directory__. For this you should create a directory named ``user_dir_template`` under the ``thonny``-package (eg. ``P:\ClassroomNetworkPrograms\Thonny\Lib\site-packages\thonny\user_dir_template``). This directory will be copied as the Thonny user directory for all users who haven't run Thonny yet.
 
 customize.py
 ~~~~~~~~~~~~ 
