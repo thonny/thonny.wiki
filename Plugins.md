@@ -76,3 +76,8 @@ TODO: See ____ for an example.
 In short: the same way as you would package and distribute any Python module or package. Just make sure your distribution name starts with `thonny-` and you have specified supported Thonny version range under dependencies. 
 
 Here is an example: https://github.com/thonny/thonny-pi
+
+## Some 3rd party plug-ins
+
+* [`thonny-ev3dev`](https://pypi.org/project/thonny-ev3dev/) by Harco Kuppens allows uploading code to EV3 (and much more)
+* [`thonny-easy`](https://pypi.org/project/thonny-easy/) by a team in University of Tartu, allows loading exercises from an online service and submitting solutions for automatic assessment.
