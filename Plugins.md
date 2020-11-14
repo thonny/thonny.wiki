@@ -79,7 +79,4 @@ Here is an example: https://github.com/thonny/thonny-pi
 
 ## Some 3rd party plug-ins
 
-* [`thonny-ev3dev`](https://pypi.org/project/thonny-ev3dev/) allows uploading code to EV3 (and much more)
-* [`thonny-easy`](https://pypi.org/project/thonny-easy/) allows loading exercises from an online service and submitting solutions for automatic assessment.
-* [`thonny-edison`](https://pypi.org/project/thonny-edison/) allows uploading Python code to [Edison educational robot](https://meetedison.com/).
-* [`thonny-dracula`](https://pypi.org/project/thonny-dracula/) adds a new dark theme.
+See https://thonny.org/#plugins
