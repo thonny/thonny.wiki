@@ -60,6 +60,23 @@ Firmware installation / upgrade
 Some MicroPython back-ends offer support for installing MicroPython to your device. In this case the back-end configuration page (Run => Select interpreter) has a button for this.
 
 
+Advanced configuration
+======================
+There are some hidden configuration options, which most of the users don't need to tweak, but which may be useful in some cases. In order to change them, you need to find the location of __configuration.ini__ (Tools => Open Thonny data folder), close Thonny and edit the file by hand.
+
+Here is an example section for ESP32 back-end:
+
+::
+    [ESP32]
+    submit_mode = raw
+    write_block_size = 255
+    write_block_delay = 0.03
+
+* ``submit_mode`` controls how code is sent to the board. Thonny 3.2 sent it via ``raw`` mode, Thonny 3.3.0 and 3.3.1 via ``paste`` mode and since 3.3.2 the default is ``raw_paste`` if the device supports it (a new mode appearing in MicroPython 1.14) or ``raw`` as fallback. If you want ``paste`` mode as fallback, then you can specify it here.
+* ``write_block_size`` and ``write_block_delay`` control how the code is submitted in raw mode and for submitting data to stdin (``write_block_size`` is also used with ``paste`` mode). Thonny will break the data into blocks of ``write_block_size`` and waits ``write_block_delay`` seconds after writing each block. You may need to lower ``write_block_delay`` and/or increase ``write_block_delay`` Thonny is having trouble with communicating with your device. Different back-ends have different defaults for these options.
+
+The section identifiers for different back-ends are ``ESP32``, ``ESP8266``, ``GenericMicroPython``, ``CircuitPython``, ``microbit``. If the section doesn't exist yet, then add it, but make sure you don't end up with several sections with same identifier (Thonny won't start then). If you mess up the configuration file, then you may delete it and Thonny will start with default options.
+
 
 History
 ======================
