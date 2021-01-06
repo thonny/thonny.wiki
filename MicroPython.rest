@@ -66,7 +66,8 @@ There are some hidden configuration options, which most of the users don't need 
 
 Here is an example section for ESP32 back-end:
 
-::
+.. sourcecode:: ini
+
     [ESP32]
     submit_mode = raw
     write_block_size = 255
