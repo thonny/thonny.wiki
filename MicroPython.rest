@@ -63,7 +63,9 @@ Some MicroPython back-ends offer support for installing MicroPython to your devi
 Time Synchronization
 =======================
 
-Thonny will automatically sync the RTC (Real Time Clock) on your board with your local time on connection. If you'd like to disable this, see the ``sync_time`` configuration option below. If this is supported for your board, calling ``utime.time()`` will give you the correct time automatically. You can also force time sync to use your local time instead of UTC by setting ``utc_clock`` to ``False``.
+Thonny will automatically sync the RTC (Real Time Clock) on your board with your local time on connection. If you'd like to disable this, see the ``sync_time`` configuration option below. If this is supported for your board, calling ``utime.time()`` will give you the correct time automatically. 
+
+Until 3.3.3 RTC was synced to UTC. Since 3.3.4 it is synced to local time by default, but you can choose UTC by setting ``utc_clock`` to ``True``.
 
 Advanced configuration
 ======================
