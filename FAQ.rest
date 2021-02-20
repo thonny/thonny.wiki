@@ -7,8 +7,3 @@ See `Translations <Translations>`_
 We're glad to add links to tutorials / help / documentation written in other languages.
 
 *A related issue: Thonny's main developers are not native English speakers. Feel free to suggest corrections for grammar / spelling / style.*
-
-How does `utime.time` return the correct time even if my board doesn't have a battery or RTC?
----------------------------------------------------------------------------------------------
-
-The specific backend for your board might sync the time on your board if your board has a onboard RTC but no battery. See [this code](https://github.com/thonny/thonny/blob/b49a3e2c7463ff836e71c25cb88494f049f3d233/thonny/plugins/rpi_pico/rpi_pico_backend.py#L10) for the implementation for Raspberry PICO.
