@@ -60,6 +60,11 @@ Firmware installation / upgrade
 Some MicroPython back-ends offer support for installing MicroPython to your device. In this case the back-end configuration page (Run => Select interpreter) has a button for this.
 
 
+Time Synchronization
+=======================
+
+Thonny will automatically sync the RTC (Real Time Clock) on your board with your local time on connection. If you'd like to disable this, see the ``sync_time`` configuration option below. If this is supported for your board, calling ``utime.time()`` will give you the correct time automatically. You can also force time sync to use your local time instead of UTC by setting ``utc_clock`` to ``False``.
+
 Advanced configuration
 ======================
 There are some hidden configuration options, which most of the users don't need to tweak, but which may be useful in some cases. In order to change them, you need to find the location of *configuration.ini* (Tools => Open Thonny data folder), close Thonny and edit the file by hand.
