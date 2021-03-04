@@ -1,4 +1,4 @@
-If Thonny has helped you and you want to support its further development, then please consider making a contribution.
+If Thonny has helped you and you would like to support its further development, then please consider making a contribution.
 
 You're welcome to [fix a bug or implement a useful feature](https://github.com/thonny/thonny/blob/master/CONTRIBUTING.rst), but if this is out of your reach, you can instead support Thonny's main author Aivar Annamaa by making a **PayPal** donation:
 
