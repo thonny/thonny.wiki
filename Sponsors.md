@@ -1,6 +1,6 @@
 If Thonny has helped you and you would like to support its further development, then please consider making a contribution.
 
-You're welcome to [fix a bug or implement a useful feature](https://github.com/thonny/thonny/blob/master/CONTRIBUTING.rst), but if this is out of your reach, you can instead support Thonny's [main author Aivar Annamaa](https://github.com/thonny/thonny/graphs/contributors) by making a **PayPal** donation:
+You're welcome to [fix a bug or implement a useful feature](https://github.com/thonny/thonny/blob/master/CONTRIBUTING.rst), but if this is out of your reach, you can instead support Thonny's [main author](https://github.com/thonny/thonny/graphs/contributors) Aivar Annamaa by making a **PayPal** donation:
 
 * [Donate 5 USD.](https://www.paypal.com/donate?business=3RQ3PMGZ6RSG4&item_name=for+developing+Thonny+IDE&currency_code=USD&amount=5)
 * [Donate 10 USD.](https://www.paypal.com/donate?business=3RQ3PMGZ6RSG4&item_name=for+developing+Thonny+IDE&currency_code=USD&amount=10)
