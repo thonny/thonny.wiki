@@ -2,9 +2,9 @@ If Thonny has helped you and you want to support its further development, then p
 
 You're welcome to [fix a bug or implement a useful feature](https://github.com/thonny/thonny/blob/master/CONTRIBUTING.rst), but if this is out of your reach, you can instead support Thonny's main author Aivar Annamaa by making a **PayPal** donation.
 
-* [Donate 5 USD.](https://www.paypal.com/donate?business=3RQ3PMGZ6RSG4&item_name=Developing+Thonny+IDE&currency_code=USD&amount=5)
-* [Donate 10 USD.](https://www.paypal.com/donate?business=3RQ3PMGZ6RSG4&item_name=Developing+Thonny+IDE&currency_code=USD&amount=15)
-* [Donate any amount.](https://www.paypal.com/donate?business=3RQ3PMGZ6RSG4&item_name=Developing+Thonny+IDE&currency_code=USD) _Note that you don't need to delete the initial 0.00 -- just type the amount together with cents._
+* [Donate 5 USD.](https://www.paypal.com/donate?business=3RQ3PMGZ6RSG4&item_name=for+developing+Thonny+IDE&currency_code=USD&amount=5)
+* [Donate 10 USD.](https://www.paypal.com/donate?business=3RQ3PMGZ6RSG4&item_name=for+developing+Thonny+IDE&currency_code=USD&amount=15)
+* [Donate any amount.](https://www.paypal.com/donate?business=3RQ3PMGZ6RSG4&item_name=for+developing+Thonny+IDE&currency_code=USD) _Note that you don't need to delete the initial 0.00 -- just type the amount together with cents._
 
 
 
