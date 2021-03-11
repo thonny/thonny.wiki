@@ -77,7 +77,7 @@ In short: the same way as you would package and distribute any Python module or 
 
 Note that Thonny uses PyPI-s Json API to get information about your plug-ins dependencies (for an example search `dist_requires` from https://pypi.org/pypi/thonny-edison/json). PyPI can extract this information only from whl files and these must be uploaded before other files (eg. tar.gz and zip).
 
-Here is an example: https://github.com/thonny/thonny-pi
+Here is an example: https://github.com/thonny/thonny-edison
 
 ## Some 3rd party plug-ins
 
