@@ -4,9 +4,9 @@ Single user
 ------------
 The main Thonny+Python bundles are designed to be installed by the end user. Therefore the Windows and Linux installers don't require admin privileges and install under the user home (``%LOCALAPPDATA%\Programs\Thonny`` or ``~/apps/thonny`` respectively) by default. For macOS it's a non-issue -- you simply copy the app bundle where you want it.
 
-All users in the local machine
-------------------------------
-The Thonny Windows installer also has an all-users mode -- for this you just need to run it as administrator (Right-click and "Run as administrator").
+All users vs. current user install
+----------------------------------
+Since Thonny 3.3.12, Windows installer will start with a dialog for choosing "For me only" or "All users" install mode. If Thonny is already installed, then previous mode will be chosen automatically. If you want to start using another mode, then you need to uninstall Thonny first. (In older versions, in order to get "all users" install you had to right-click the installer and select "Run as administrator". Since 3.3.12 this trick doesn't affect installation mode anymore.)
 
 In Linux you can either install the ``thonny`` package from your distro's repository (this may be an older version) or you can simply run the bundle installer with ``sudo`` and choose a target directory which is accessible for all users. If the target directory is outside of ``/home``, the installer creates a launcher for all users.
 
