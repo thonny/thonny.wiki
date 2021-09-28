@@ -21,8 +21,6 @@ The Thonny and Python bundle should work on these Linuxes or newer:
 
 It may run on other distros/versions, but the requirement is that the distro should be with *glibc-2.15* or newer.
 
-(If you can't install or run the bundled Thonny, then try to `install Python and Thonny separately <SeparateInstall>`_.)
-
 
 Installing
 ~~~~~~~~~~~~
@@ -63,3 +61,8 @@ Execute the uninstall command shown by the installer, eg.
 .. sourcecode:: none
 
     > sudo /opt/thonny/bin/uninstall
+
+Installing with pip
+-------------------
+See `the Linux section in "Separate Install" <https://github.com/thonny/thonny/wiki/SeparateInstall#linux>`_ (and pay attention to the tkinter part!).
+
