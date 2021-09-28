@@ -3,7 +3,7 @@ If there is no Thonny+Python bundle for your operating system, or you can't/or d
 General steps
 --------------
 
-1. Install Python 3.5 or later (or choose an existing installation).
+1. Install Python 3.7 or later (or choose an existing installation).
 2. Install Thonny package with ``pip`` (possibly ``pip3``) using your operating system command line.
 3. Run Thonny package.
 
@@ -14,7 +14,7 @@ See `Windows <Windows>`_
 
 Mac OS X
 -----------
-If you don't have Python 3.5 or later installed, go to https://www.python.org/downloads/mac-osx/ and install the latest Python from there. (nb! Thonny requires Python which is linked to Tk 8.6. Python installers provided at www.python.org are suitable.)
+If you don't have Python 3.7 or later installed, go to https://www.python.org/downloads/mac-osx/ and install the latest Python from there. (nb! Thonny requires Python which is linked to Tk 8.6. Python installers provided at www.python.org are suitable.)
 
 For installing Thonny as a package, you need to go to the system command line and execute something like ``pip install thonny``, but you need to make sure that the command ``pip`` is related to the correct Python installation.
 
@@ -40,3 +40,26 @@ Now you can run Thonny with the following command:
 .. sourcecode:: bash
 
     /Library/Frameworks/Python.framework/Versions/3.7/bin/python3.7 -m thonny
+
+
+Linux
+------
+
+First, make sure you have tkinter and pip (and optionally venv):
+
+* Debian based: ``sudo apt install python3-tk python3-pip python3-venv``
+* Fedora: ``sudo dnf install python3-tkinter python3-pip``
+
+Create a virtual environment (optional)
+
+#. ``cd suitable_location_for_thonny_venv``
+#. ``python3 -m venv thonny_venv``
+#. ``. thonny_venv/activate``
+
+Install 
+
+* ``pip3 install thonny``
+
+Run
+
+* ``thonny``
