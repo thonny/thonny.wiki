@@ -1,0 +1,1 @@
+If Assistant gives you many false alarms (eg. when you want to use 2 spaces for indenting instead 4), you can look for respective warning code at https://github.com/janjur/readable-pylint-messages (eg. `bad-indentation`) and silence this warning under "Tools => Options => Assistant".
