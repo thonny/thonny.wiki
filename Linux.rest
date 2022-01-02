@@ -12,15 +12,15 @@ Installing prebuilt Thonny+Python bundles
 -----------------------------------------
 The Thonny and Python bundle should work on these Linuxes or newer:
 
-* Mint 13 Maya
-* Debian 8 Jessie
-* Ubuntu 12.04 precise
-* Opensuse 13.1
-* Fedora 21
-* CentOS 7.1
+* Mint 18 Sylvia
+* Debian 9 Stretch
+* Ubuntu 16.04 precise
+* Opensuse 42.2
+* Fedora 22
+* CentOS 8.5
 
 
-It may run on other distros/versions, but the requirement is that the distro should be with *glibc-2.15* or newer.
+It may run on other distros/versions, but the requirement is that the distro should be with *glibc-2.21* or newer.
 
 
 Installing
@@ -38,7 +38,7 @@ Alternative installation method
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ 
 If you want more control, then you can do the installation steps separately.
 
-`Download <https://github.com/thonny/thonny/releases>`_ the file with tar.gz extension. If you have 64-bit Linux, then use file with x86_64 suffix, otherwise use the one with i686 suffix. (Run ``uname -m`` in the terminal if you are not sure which you have).
+`Download <https://github.com/thonny/thonny/releases>`_ the file with tar.gz extension. If you have 64-bit x86 Linux, then use file with x86_64 suffix, otherwise use the one with i686 suffix. (Run ``uname -m`` in the terminal if you are not sure which you have). **NB! Since Thonny 4.0 we only provide only 64-bit bundles for x84 Linux!**.
 
 Unpack the file and run the installation script. For example, in the Ubuntu command line you could execute the following commands:
 
