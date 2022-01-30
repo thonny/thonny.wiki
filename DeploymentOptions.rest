@@ -22,7 +22,7 @@ Independently of the Thonny program files' location, on the first run it creates
 
 * if **environment variable** ``THONNY_USER_DIR`` is defined ⇒ the value of this variable
 * else if Thonny runs in **portable mode** ⇒ ``user_data`` under the main directory of the program (Since 3.2)
-* else if pip-installed into a **virtual environment** ⇒ ``.thonny`` under the root of the environment
+* else if pip-installed into a **virtual environment** (and it's not the special "private" environment created by Thonny's Linux installer) ⇒ ``.thonny`` under the root of the environment
 * else if installed on **Windows** ⇒ ``%APPDATA%\Thonny``
 * else if installed on **macOS** ⇒ ``~/Library/Thonny``
 * else if installed on **Linux** ⇒ ``$XDG_CONFIG_HOME/Thonny`` (usually ``~/.config/Thonny``)
