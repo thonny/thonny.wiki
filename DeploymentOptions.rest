@@ -1,4 +1,4 @@
-nb! These instructions apply to Thonny since version 3.0
+NB! These instructions apply to Thonny since version 3.0
 
 Single user
 ------------
@@ -72,7 +72,7 @@ You can arrange your shared Thonny so that the students can start off with the s
 
 Just  pip-install the required packages and plug-ins directly into the ``site-packages`` of the bundled Python (or external Python if so configured). The easiest way for this is to open Thonny, select "Tools => Open system shell..." and use command-line pip. 
 
-**nb!** Each time you re-install Thonny, its program directory will be cleaned first. This means that the shared packages you installed into the bundled Python's ``site-packages`` need to be reinstalled after reinstalling/upgrading Thonny.
+**NB!** Each time you re-install Thonny, its program directory will be cleaned first. This means that the shared packages you installed into the bundled Python's ``site-packages`` need to be reinstalled after reinstalling/upgrading Thonny.
 
 Prescribing 3rd party packages to students who installed Thonny themselves
 ---------------------------------------------------------------------------
@@ -90,7 +90,7 @@ Since 3.2 Thonny will work in portable mode simply when being run from a removab
 * (Since 3.2) In Linux extract the tar.gz file from the release page to the removable drive. Delete (or ignore) the ``install`` and ``install.py`` files. Launch the program with ``bin/thonny``.
 * (Since 3.2) In macOS simply copy the app bundle to the removable drive. Launch the program as usual.
 
-nb! Always pay attention to the installation target directory in "Tools => Manage packages" and "Tools => Manage plug-ins". Unless you are using a virtual backend, Thonny will install new packages to global user-site-packages even when running in portable mode. This will probably be changed in version 4.0 (#718).
+NB! Always pay attention to the installation target directory in "Tools => Manage packages" and "Tools => Manage plug-ins". Unless you are using a virtual backend, Thonny will install new packages to global user-site-packages even when running in portable mode. This will probably be changed in version 4.0 (#718).
 
 If you want to add new 3rd party packages to your portable Thonny, then install them directly into main site-packages (*Tools => Open System shell* and ``pip install ...``).
 

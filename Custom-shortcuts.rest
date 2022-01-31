@@ -17,4 +17,4 @@ Let's analyze ``run_current_script = <Control-e>``. The left part is the command
 
 In order to find what command ids are available, you need to `search the codebase for ".add_command" <https://github.com/thonny/thonny/search?q=.add_command&unscoped_q=.add_command>`_. Command id is the first argument to this call.
 
-The event sequence usually consists of a modifier (eg. ``Alt``, ``Control``, ``Command``) and a letter or a `special key <http://infohost.nmt.edu/tcc/help/pubs/tkinter/web/key-names.html>`_. nb! If you don't want to include ``Shift`` in the shortcut then write the letter in lowercase. Thonny takes care of proper presentation of the shortcut in menu items.
+The event sequence usually consists of a modifier (eg. ``Alt``, ``Control``, ``Command``) and a letter or a `special key <http://infohost.nmt.edu/tcc/help/pubs/tkinter/web/key-names.html>`_. NB! If you don't want to include ``Shift`` in the shortcut then write the letter in lowercase. Thonny takes care of proper presentation of the shortcut in menu items.
