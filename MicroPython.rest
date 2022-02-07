@@ -87,7 +87,7 @@ Here is an example section for ESP32 back-end:
 * ``sync_time = True`` (default) makes Thonny to update device's real time clock (RTC) after connecting. You may want to turn it off when you are using another means for updating RTC (eg. NTP) or when you don't care and want connecting to be as fast as possible
 * ``utc_clock = False`` means device's RTC gets synchronized to (or is assumed to keep) local time (default since Thonny 3.3.4). ``utc_clock = True`` would use UTC instead (default until 3.3.3). File browser will adapt to either setting and shows modification times in local time.
 
-The section identifiers for different back-ends are ``ESP32``, ``ESP8266``, ``GenericMicroPython``, ``CircuitPython``, ``microbit``. If the section doesn't exist yet, then add it, but make sure you don't end up with several sections with same identifier (Thonny won't start then). If you mess up the configuration file, then you may delete it and Thonny will start with default options.
+The section identifiers for different back-ends are ``ESP32``, ``ESP8266``, ``GenericMicroPython``, ``CircuitPython``, ``microbit``, ``RP2040``, ``RPiPico``. If the section doesn't exist yet, then add it, but make sure you don't end up with several sections with same identifier (Thonny won't start then). If you mess up the configuration file, then you may delete it and Thonny will start with default options.
 
 
 History
