@@ -6,7 +6,7 @@ By March 19th, several Ukrainian cities are being shelled by the Russian army an
 
 ## How can you help?
 
-While the governments of several countries have sent different kind of help to Ukraine, we as individuals also have responsibilities before Ukrainians, who fight not only for their own country but also for the peace in Europe. There are several options for supporting their cause:
+While the governments of several countries have sent different kind of help to Ukraine, we as individuals also have responsibilities before Ukrainians, who fight not only for their own country but also for the peace in the world. There are several options for supporting their cause:
 
 * **Donate.** Choose wisely, though. See https://euromaidanpress.com/2022/02/27/verified-ways-to-help-the-ukrainian-army/ for advice.
 * **Support Ukrainian refugees.** The deserve it! Even when the economic hardships are becoming harder, don't forget to imagine yourself in their shoes. Approach them, learn about their journey, support their hope and dignity.
