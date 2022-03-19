@@ -1,3 +1,13 @@
 On 24th of February 2022, Russian army under the command of the president Vladimir Putin invaded Ukraine, an independent country. The invasion was backed by a made up story about the need to protect Russian-speaking population in Ukraine. The story was soon debunked by the Russian army itself by its bombing of civilian districts in several cities with large Russian population.
 
-Unable to break the resistance of Ukrainian army and population, Russian army resorted to terror. Between February 24th and March 17th, Russian army [is known to have killed at least 816 civilians](https://ukraine.un.org/en/175209-ukraine-civilian-casualties-17-march-2022), not only by shelling civilian targets but even by shooting fleeing people, including children. The real number of casualties is unknown, because situation in besieged cities (e.g. Mariupol) does not allow neither collecting nor counting the dead.
+Unable to break the resistance of Ukrainian army and population, Russian army resorted to terror. Between February 24th and March 17th, [Russian army is known to have killed at least 816 civilians](https://ukraine.un.org/en/175209-ukraine-civilian-casualties-17-march-2022), not only by shelling civilian targets but even by shooting fleeing people, including children. **The real number of casualties is unknown**, because the situation in besieged cities (e.g. Mariupol) does not allow neither collecting nor counting the dead.
+
+By March 19th, several Ukrainian cities are being shelled by the Russian army and more than 3 million Ukrainians have fled their country.
+
+## How can you help?
+
+While the governments of several countries have sent different kind of help to Ukraine, we as individuals also have responsibilities before Ukrainians, who fight not only for their own country but also for the peace in Europe. There are several options for supporting their cause:
+
+* **Donate.** Choose wisely, though. See https://euromaidanpress.com/2022/02/27/verified-ways-to-help-the-ukrainian-army/ for advice.
+* **Support Ukrainian refugees.** The deserve it! Even when the economic hardships are becoming harder, don't forget to imagine yourself in their shoes. Listen them, learn about their journey, support their hope and dignity.
+* **Demand empathy from your government.** If [thousands of Russian people can do it in spite of the risk of being imprisoned](https://en.wikipedia.org/wiki/2022_anti-war_protests_in_Russia), you can do it as well.
