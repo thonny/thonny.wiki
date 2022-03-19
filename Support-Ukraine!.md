@@ -9,6 +9,6 @@ By March 19th, several Ukrainian cities are being shelled by the Russian army an
 While the governments of several countries have sent different kind of help to Ukraine, we as individuals also have responsibilities before Ukrainians, who fight not only for their own country but also for the peace in the world. There are several options for supporting their cause:
 
 * **Donate.** Choose wisely, though. See https://euromaidanpress.com/2022/02/27/verified-ways-to-help-the-ukrainian-army/ for advice.
-* **Support Ukrainian refugees.** The deserve it! Even when the economic hardships are becoming harder, don't forget to imagine yourself in their shoes. Approach them, learn about their journey, support their hope and dignity.
+* **Support Ukrainian refugees.** They deserve it. Even when the economic hardships are becoming harder, don't forget to imagine yourself in their shoes. Approach them, learn about their journey, support their hope and dignity.
 * **Demand empathy towards Ukraine from your government.** If [thousands of Russians can do it in spite of the risk of being imprisoned](https://en.wikipedia.org/wiki/2022_anti-war_protests_in_Russia), you can do it as well.
 * **Don't spread the misinformation.** Russian government is trying hard to paint a deceptive picture about the situation. Be critical while consuming or sharing information. Compare different news sources. If you have Ukrainian refugees in your community then talk to them. Use common sense. Don't be afraid to be proved wrong.
