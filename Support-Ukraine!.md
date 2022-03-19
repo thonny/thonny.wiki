@@ -10,4 +10,4 @@ While the governments of several countries have sent different kind of help to U
 
 * **Donate.** Choose wisely, though. See https://euromaidanpress.com/2022/02/27/verified-ways-to-help-the-ukrainian-army/ for advice.
 * **Support Ukrainian refugees.** The deserve it! Even when the economic hardships are becoming harder, don't forget to imagine yourself in their shoes. Listen them, learn about their journey, support their hope and dignity.
-* **Demand empathy from your government.** If [thousands of Russian people can do it in spite of the risk of being imprisoned](https://en.wikipedia.org/wiki/2022_anti-war_protests_in_Russia), you can do it as well.
+* **Demand empathy towards Ukraine from your government.** If [thousands of Russian people can do it in spite of the risk of being imprisoned](https://en.wikipedia.org/wiki/2022_anti-war_protests_in_Russia), you can do it as well.
