@@ -2,7 +2,7 @@ On 24th of February, Russian army under the command of Vladimir Putin invaded Uk
 
 Unable to break the resistance of Ukrainian army and population, Russian army resorted to terror. Between February 24th and March 31st, [Russian army is known to have killed at least 1232 civilians](https://www.ohchr.org/en/press-releases/2022/03/ukraine-civilian-casualty-update-31-march-2022), not only by shelling civilian targets but even by intentionally shooting fleeing people, including children. **The real number of casualties is unknown**, because the situation in besieged cities (e.g. Mariupol) does not allow neither collecting nor counting the dead.
 
-By March 19th, several Ukrainian cities are being shelled by the Russian army and more than 3 million Ukrainians have fled their country.
+By March 30th, several Ukrainian cities are being shelled by the Russian army and more than 4 million Ukrainians have fled their country.
 
 ## How can you help?
 
