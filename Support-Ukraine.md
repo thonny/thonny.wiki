@@ -1,8 +1,8 @@
 On 24th of February, Russian army under the command of Vladimir Putin invaded Ukraine, an independent country in Europe. The invasion was backed by a made-up story about the need to protect Russian-speaking population in Ukraine. The story was soon debunked by the Russian army itself by its bombing of the civilian districts in several cities with large Russian population.
 
-Unable to break the resistance of Ukrainian army and population, Russian army resorted to terror. Between February 24th and September 26th, [Russian army is known to have killed at least 6000 civilians](https://www.ohchr.org/en/news/2022/09/ukraine-civilian-casualty-update-26-september-2022), not only by shelling civilian targets but even by intentionally shooting fleeing people, including children. **The real number of casualties is unknown** because the situation in several cities allows neither collecting nor counting the dead. There are hundreds of registered reports about Russian soldiers raping women an children in Ukraine. Hundreds of thousands of Ukrainians have been forcefully deported to Russia.
+Unable to break the resistance of Ukrainian army and population, Russian army resorted to terror. Between February 24th 2022 and January 10th 2023, [Russian army is known to have killed over 6900 and injured over 11 000 civilians](https://www.ohchr.org/en/news/2023/01/ukraine-civilian-casualty-update-10-january-2023), not only by shelling civilian targets but even by intentionally shooting fleeing people, including children. **The real number of casualties is unknown** because the situation in several cities allows neither collecting nor counting the dead. There are hundreds of registered reports about Russian soldiers raping women an children in Ukraine. Hundreds of thousands of Ukrainians have been forcefully deported to Russia.
 
-As of October 2nd, several Ukrainian cities are being targeted by the Russian missiles and more than 7 million Ukrainians have fled their country.
+As of January 2023, several Ukrainian cities are being targeted by the Russian missiles and about 8 million Ukrainians have fled their country.
 
 ## How can you help?
 
