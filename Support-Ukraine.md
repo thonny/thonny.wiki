@@ -6,7 +6,7 @@ As of January 2023, several Ukrainian cities are being targeted by the Russian m
 
 ## How can you help?
 
-While the governments of several countries have sent different kind of help to Ukraine, we as individuals also have responsibilities in front of Ukrainians, who fight not only for their own country but also for the rest of Europe. There are several options for supporting them:
+While the governments of several countries have sent different kinds of help to Ukraine, we as individuals also have responsibilities in front of Ukrainians, who fight not only for their own country but also for the rest of Europe. There are several options for supporting them:
 
 * **Support Ukrainian refugees.** Putin launched the terror at civilians with the hope that the tensions created by the refugee crisis will weaken Europe. Even when the economic hardships are becoming harder, don't forget to imagine yourself in the shoes of people who have lost their homes and relatives. Approach them, learn about them, support their hope and dignity. They deserve it. Don't allow discomfort to break our unity.
 * **Demand actions from your government.** If [thousands of Russians can speak up in spite of the big risk of being imprisoned](https://en.wikipedia.org/wiki/2022_anti-war_protests_in_Russia), you can do it as well.
