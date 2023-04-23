@@ -12,15 +12,15 @@ Installing prebuilt Thonny+Python bundles
 -----------------------------------------
 The Thonny and Python bundle should work on these Linuxes or newer:
 
-* Mint 18 Sylvia
-* Debian 9 Stretch
-* Ubuntu 16.04 precise
-* Opensuse 42.2
-* Fedora 22
+* Mint 19 Tricia
+* Debian 10 Buster
+* Ubuntu 10.04 Bionic
+* Opensuse 15.4
+* Fedora 28
 * CentOS 8.5
 
 
-It may run on other distros/versions, but the requirement is that the distro should be with *glibc-2.21* or newer.
+It may run on other distros/versions, but the requirement is that the distro should be with *glibc-2.27* or newer (it is built on Ubuntu 18.04).
 
 
 Installing
