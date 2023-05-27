@@ -7,7 +7,7 @@ Linux
 ------
 Before being able to connect to your device via USB, you may need to add your user to the ``dialout`` group (more generally, to the group, which owns the port, eg  ``/dev/ttyUSB0``).
 
-If you don't see the port after plugging in the device, then ``brltty`` `may be interfering <https://koen.vervloesem.eu/blog/how-to-stop-brltty-from-claiming-your-usb-uart-interface-on-linux/>`_. If you don't need it, then simply ``sudo apt autoremove brltty``.
+If you don't see the port after plugging in the device, then `brltty <https://brltty.app/>`_ `may be interfering <https://koen.vervloesem.eu/blog/how-to-stop-brltty-from-claiming-your-usb-uart-interface-on-linux/>`_. If you don't need it, then simply ``sudo apt autoremove brltty``.
 
 Configuration
 ==============
