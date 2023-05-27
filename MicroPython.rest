@@ -1,5 +1,14 @@
 *This page describes MicroPython support since Thonny 3.2. See the bottom of the page for historical notes.*
 
+Preparation
+===========
+
+Linux
+------
+Before being able to connect to your device USB, you may need to add your user to the ``dialout`` group (more generally, to the group, which owns the port, eg  ``/dev/ttyUSB0``).
+
+If you don't see the port after connecting the device, then ``brltty`` `may be interfering <https://koen.vervloesem.eu/blog/how-to-stop-brltty-from-claiming-your-usb-uart-interface-on-linux/>`_. If you don't need ``brltty``, then simply ``sudo apt autoremove brltty``.
+
 Configuration
 ==============
 Before continuing, make sure that you have your device attached to a USB port. 
