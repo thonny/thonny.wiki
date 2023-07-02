@@ -1,1 +1,1 @@
-*Friendly traceback* is a Python package by André Roberge, which aims to offer beginner-friendly Python error messages. See the documentation for more info: https://aroberge.github.io/friendly-traceback-docs/docs/html/
+*Friendly traceback* is a Python package by André Roberge, which aims to offer beginner-friendly Python error messages. See the documentation for more info: https://friendly-traceback.github.io/docs/
