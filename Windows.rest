@@ -42,27 +42,22 @@ If Thonny complains about a missing vcruntime140.dll, then you could try install
 Installing Thonny and Python separately
 -------------------------------------------
 
-In the following I'm assuming that you want to install Thonny on Python 3.7 and Python is installed in the default location. 
+In the following I'm assuming that you want to install Thonny on Python 3.8 and Python is installed in the default location. 
 
-*If you are using Windows XP, then you need to use Python 3.4 (e.g. https://www.python.org/ftp/python/3.4.4/python-3.4.4.msi), as later Python versions are not compatible with XP. In this case the latest usable Thonny version is 2.1.22 and you should install it with `pip install thonny==2.1.22`.*
+If you are using Windows 7, 8 or 8.1, then you need to use Python 3.8, as later Python versions are not compatible with these Windows versions. In this case the latest usable Thonny version is 4.1.* and you should install it with `pip install thonny==4.1.*`.
 
 
-After installing Python, open a Windows command prompt and enter the following command (assuming you installed Python to C:\Python37-32) and hit ENTER:
+After installing Python, open a Windows command prompt and enter the following command (assuming you installed Python to C:\Python38) and hit ENTER:
 
 .. sourcecode:: bash
 
-        C:\Python37-32\Scripts\pip install thonnyapp
+        C:\Python38\Scripts\pip install thonny
 
 
-This command installs the latest ``thonny`` and ``thonnyapp`` packages to your Python and also creates shortcuts on the Desktop and in the Start menu.
-
-You will see something like this:
-
-.. image:: https://bitbucket.org/repo/gXnbod/images/634140268-Clipboard03.png
-   :alt: Clipboard03.png
+This command installs the latest compatible ``thonny`` package and its dependencies to your Python. In order to run Thonny you need to launch `C:\Python38\Scripts\thonny`. For more comfortable launching your can create a Desktop shortcut to this file.
 
 If you subsequently want to update Thonny, then open the command prompt again and enter:
 
 .. sourcecode:: bash
 
-        C:\Python37-32\Scripts\pip install -U thonnyapp
+        C:\Python38\Scripts\pip install -U thonny
