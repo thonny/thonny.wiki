@@ -44,7 +44,7 @@ Installing Thonny and Python separately
 
 In the following I'm assuming that you want to install Thonny on Python 3.8 and Python is installed in the default location. 
 
-If you are using Windows 7, 8 or 8.1, then you need to use Python 3.8, as later Python versions are not compatible with these Windows versions. In this case the latest usable Thonny version is 4.1.* and you should install it with `pip install thonny==4.1.*`.
+If you are using Windows 7, 8 or 8.1, then you need to use Python 3.8, as later Python versions are not compatible with these Windows versions. In this case the latest usable Thonny version is 4.1.* and you should install it with ``pip install thonny==4.1.*``.
 
 
 After installing Python, open a Windows command prompt and enter the following command (assuming you installed Python to C:\Python38) and hit ENTER:
