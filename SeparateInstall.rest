@@ -30,17 +30,13 @@ Assuming you are using official Python 3.10 distribution, paste the following in
 
     /Library/Frameworks/Python.framework/Versions/3.10/bin/pip3.10 install thonny
 
-You should see something like this:
-
-.. image:: https://bitbucket.org/repo/gXnbod/images/4031047622-Screen%20Shot%202015-11-26%20at%2014.24.23.png
-   :alt: Screen Shot 2015-11-26 at 14.24.23.png
-
 Now you can run Thonny with the following command:
 
 .. sourcecode:: bash
 
     /Library/Frameworks/Python.framework/Versions/3.10/bin/python3.10 -m thonny
 
+If you know how, then feel free to do the steps above inside a virtual environment.
 
 Linux
 ------
