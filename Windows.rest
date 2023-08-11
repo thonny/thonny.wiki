@@ -54,7 +54,7 @@ After installing Python, open a Windows command prompt and enter the following c
         C:\Python38\Scripts\pip install thonny
 
 
-This command installs the latest compatible ``thonny`` package and its dependencies to your Python. In order to run Thonny you need to launch `C:\Python38\Scripts\thonny`. For more comfortable launching your can create a Desktop shortcut to this file.
+This command installs the latest compatible ``thonny`` package and its dependencies to your Python. In order to run Thonny you need to launch ``C:\Python38\Scripts\thonny``. For more comfortable launching your can create a Desktop shortcut to this file.
 
 If you subsequently want to update Thonny, then open the command prompt again and enter:
 
