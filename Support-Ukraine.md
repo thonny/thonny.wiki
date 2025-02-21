@@ -4,7 +4,8 @@ Unable to break the resistance of Ukrainian army and population, Russian army re
 
 As of February 2025, several Ukrainian cities are being targeted by the Russian missiles and about 7 million Ukrainians have fled their country.
 
-The United States, under Joe Biden’s administration, has been Ukraine’s primary ally in this fight. **In February 2025, Donald Trump, the new President of the United States [launched a campaign against the President of Ukraine](https://edition.cnn.com/2025/02/19/europe/zelensky-trump-reaction-intl/index.html)**, with growing signs of a potential alignment of interests between the U.S. and Russia at Ukraine’s expense. Donald Trump’s echoing of Putin’s rhetoric and his demands for a huge share of Ukraine’s natural resources suggest that a ‘[deal](https://www.goodreads.com/quotes/7168237-my-style-of-deal-making-is-quite-simple-and-straightforward-i)’ reminiscent of the [Molotov–Ribbentrop Pact](https://en.wikipedia.org/wiki/Molotov%E2%80%93Ribbentrop_Pact) could be in the making (https://www.ft.com/content/ac1dcb02-4c5f-4a36-935a-f7ef0a934c7b).
+The United States, under Joe Biden’s administration, has been Ukraine’s primary ally in this fight. **In February 2025, Donald Trump, the new President of the United States [launched a campaign against the President of Ukraine](https://edition.cnn.com/2025/02/19/europe/zelensky-trump-reaction-intl/index.html)**, with growing signs of a potential alignment of interests between the U.S. and Russia at Ukraine’s expense. Donald Trump’s echoing of Putin’s rhetoric and his demands for a huge share of Ukraine’s natural resources raises concerns that a ‘[deal](https://www.goodreads.com/quotes/7168237-my-style-of-deal-making-is-quite-simple-and-straightforward-i)’ reminiscent of the [Molotov–Ribbentrop Pact](https://en.wikipedia.org/wiki/Molotov%E2%80%93Ribbentrop_Pact) could be in the making (https://www.ft.com/content/ac1dcb02-4c5f-4a36-935a-f7ef0a934c7b).
+
 
 ## How can you help?
 
