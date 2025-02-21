@@ -4,7 +4,7 @@ Unable to break the resistance of Ukrainian army and population, Russian army re
 
 As of February 2025, several Ukrainian cities are being targeted by the Russian missiles and about 7 million Ukrainians have fled their country.
 
-**In February 2025, Donald Trump, the President of the United States launched a campaign against the President of Ukraine**, with growing signs of a potential alignment of interests between the U.S. and Russia at Ukraine’s expense. Donald Trump’s echoing of Putin’s rhetoric and his demands for a share of Ukraine’s natural resources suggest that a ‘[deal](https://www.goodreads.com/quotes/7168237-my-style-of-deal-making-is-quite-simple-and-straightforward-i)’ reminiscent of the [Molotov–Ribbentrop Pact](https://en.wikipedia.org/wiki/Molotov%E2%80%93Ribbentrop_Pact) could be in the making.
+**In February 2025, Donald Trump, the President of the United States [launched a campaign against the President of Ukraine](https://edition.cnn.com/2025/02/19/europe/zelensky-trump-reaction-intl/index.html)**, with growing signs of a potential alignment of interests between the U.S. and Russia at Ukraine’s expense. Donald Trump’s echoing of Putin’s rhetoric and his demands for a share of Ukraine’s natural resources suggest that a ‘[deal](https://www.goodreads.com/quotes/7168237-my-style-of-deal-making-is-quite-simple-and-straightforward-i)’ reminiscent of the [Molotov–Ribbentrop Pact](https://en.wikipedia.org/wiki/Molotov%E2%80%93Ribbentrop_Pact) could be in the making.
 
 ## How can you help?
 
